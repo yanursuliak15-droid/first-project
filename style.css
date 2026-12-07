@@ -1,0 +1,22 @@
+h1{
+    text-align:center;
+    background-color: rgb(43, 0, 255);
+    color: black;
+    text-transform: uppercase;
+}
+img{
+    width:450px;
+    border:10px solid blueviolet;
+    margin:50px;
+}
+.third-img{
+     border:15px dotted red;
+}
+ul{
+    color:blueviolet;
+}
+.last-item{
+  background-color:blue;
+  color:red;
+  text-decoration: underline;
+}
